@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#181612">
+  <meta name="description" content="Conheça a vitrine da Porto For Men, loja de moda masculina em Porto Seguro, BA.">
+  <title>Porto For Men | Moda masculina em Porto Seguro</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="catalogo.js" defer></script>
+</head>
+<body id="inicio">
+  <header>
+    <div class="wrap header">
+      <a class="brand" href="#inicio"><img src="assets/logo.webp" alt="Porto For Men"></a>
+      <nav aria-label="Navegação principal">
+        <a href="#catalogo">Vitrine</a>
+        <a href="#loja">A loja</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="title">
+      <div class="hero-copy">
+        <p class="eyebrow">Moda masculina · Porto Seguro, BA</p>
+        <h1 id="title">Seu estilo.<br><em>Seu Porto.</em></h1>
+        <p>Camisas, jeans e calçados para montar do look casual à produção de fim de semana.</p>
+        <a class="action" href="#catalogo">Explorar a vitrine</a>
+      </div>
+      <img class="hero-photo" src="assets/loja.webp" alt="Interior da Porto For Men com manequim e araras de roupas">
+    </section>
+    <section class="catalog wrap" id="catalogo" aria-labelledby="catalog-title">
+      <h2 id="catalog-title">Vitrine Porto For Men</h2>
+      <div class="filters" role="group" aria-label="Filtrar peças" hidden>
+        <button type="button" data-filter="todos" aria-pressed="true">Todos</button>
+        <button type="button" data-filter="camisas" aria-pressed="false">Camisas</button>
+        <button type="button" data-filter="jeans" aria-pressed="false">Jeans</button>
+        <button type="button" data-filter="calcados" aria-pressed="false">Calçados</button>
+      </div>
+      <div class="grid">
+        <article class="card" data-category="camisas">
+          <img src="assets/camisas.webp" loading="lazy" alt="Camisas claras e coloridas expostas em uma arara">
+          <div><h3>Camisas</h3><button type="button" hidden>Ver detalhes</button></div>
+        </article>
+        <article class="card" data-category="jeans">
+          <img src="assets/jeans.webp" loading="lazy" alt="Peças jeans penduradas acima da prateleira de tênis">
+          <div><h3>Jeans</h3><button type="button" hidden>Ver detalhes</button></div>
+        </article>
+        <article class="card" data-category="calcados">
+          <img src="assets/calcados.webp" loading="lazy" alt="Tênis claros e escuros expostos em uma prateleira">
+          <div><h3>Calçados</h3><button type="button" hidden>Ver detalhes</button></div>
+        </article>
+      </div>
+    </section>
+    <section class="visit" id="loja">
+      <div class="wrap">
+        <div>
+          <h2>Visite a loja</h2>
+          <p>A Porto For Men é uma loja de moda masculina em Porto Seguro. Passe na loja para conhecer as peças de perto e experimentar seus looks.</p>
+          <a class="action" href="https://www.google.com/maps/search/?api=1&amp;query=Av.+dos+Navegantes+191+Porto+Seguro+BA" target="_blank" rel="noopener">Como chegar</a>
+        </div>
+        <div class="contact">
+          <h3>Endereço</h3>
+          <p>Av. dos Navegantes, 191, Loja 05<br>Porto Seguro, BA</p>
+          <h3>Horário</h3>
+          <p>Das 9h às 18h30<br>Sábado até as 13h</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <strong>PORTO FOR MEN</strong>
+      <a href="https://www.instagram.com/porto_for_men/" target="_blank" rel="noopener">@porto_for_men</a>
+    </div>
+  </footer>
+  <dialog aria-labelledby="product-title">
+    <form method="dialog"><button>Fechar</button></form>
+    <h3 id="product-title"></h3>
+    <p>Consulte a loja para saber quais modelos e tamanhos estão disponíveis.</p>
+    <a class="action" href="https://www.instagram.com/porto_for_men/" target="_blank" rel="noopener">Consultar pelo Instagram</a>
+  </dialog>
+</body>
+</html>
